@@ -1,2 +1,7 @@
 # brightsmile-dental-sample
-Sample dental clinic website with online booking and smart chatbot
+
+Sample dental clinic website with online booking and smart chatbot.
+
+Live demo: https://misterm7.com/samples/dental/
+
+Built by Misterm7 — 3D animated websites, smart chatbots & SEO optimization. Free preview first: https://misterm7.com
